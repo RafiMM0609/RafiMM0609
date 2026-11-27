@@ -19,7 +19,7 @@ rafi = {
     "focus"     : ["Agentic AI & Software Factories", "Full-Stack Web Apps", "Local-First AI Tools"],
     "languages" : ["Python", "TypeScript", "JavaScript", "Go", "Shell", "SQL", "C/C++", "Lua"],
     "currently" : "Building autonomous agent workflows (ACP/MCP), privacy-first AI tools & Nuxt/FastAPI apps",
-    "contact"   : "rafimahrus@gmail.com",
+    "contact"   : "mahrusrafi@gmail.com",
 }
 ```
 
@@ -143,7 +143,7 @@ rafi = {
 - 🌐 Shipping **full-stack applications** with **Nuxt 3**, **Vue**, **TypeScript**, and **Tailwind CSS**
 - 🧪 Practicing clean engineering with **uv**, **pytest**, **Vitest**, **Ruff**, and **Playwright**
 - 👯 Open to collaborate on **AI Agents**, **Full-Stack Web**, and **Developer Tooling**
-- 📫 Reach me at: [rafimahrus@gmail.com](mailto:rafimahrus@gmail.com)
+- 📫 Reach me at: [mahrusrafi@gmail.com](mailto:mahrusrafi@gmail.com)
 
 </details>
 
@@ -152,7 +152,7 @@ rafi = {
 ## 🌐 Let's Connect!
 
 <div align="center">
-  <a href="mailto:rafimahrus@gmail.com">
+  <a href="mailto:mahrusrafi@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/RafiMM0609">
